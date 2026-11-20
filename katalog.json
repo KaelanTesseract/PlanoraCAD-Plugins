@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "eintraege": [
+    {
+      "id": "planora.beispiel-hallo",
+      "name": { "de": "Beispiel-Hallo", "en": "Hello example" },
+      "beschreibung": {
+        "de": "Beispiel-Plug-in: öffnet einen Dialog und sagt Hallo.",
+        "en": "Example plug-in: opens a dialog and says hello."
+      },
+      "kategorie": "beispiele",
+      "repo": "https://github.com/KaelanTesseract/PlanoraCAD-Plugin-Hallo"
+    }
+  ]
+}
