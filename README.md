@@ -7,11 +7,12 @@ PlanoraCAD liest die Datei `katalog.json` aus dem **neuesten Release** dieses Re
 ## Neue Katalog-Version veröffentlichen
 
 1. `katalog.json` ändern und committen.
-2. Ein neues Release anlegen (kein Entwurf) und `katalog.json` sowie die Symbole als Dateien anhängen.
+2. Ein neues Release anlegen (kein Entwurf, keine Vorabversion) und `katalog.json` sowie die Symbole als Dateien anhängen.
 
 Regeln:
 
-- `katalog.json` höchstens 1 MiB, Symbole PNG oder SVG mit höchstens 256 KiB, höchstens 100 Symbole.
+- `katalog.json` höchstens 1 MiB.
+- Symbole nur als PNG, höchstens 256×256 Pixel und 256 KiB, empfohlen 64×64 oder 128×128, höchstens 100 Symbole.
 - Kategorien: `elektronik`, `import-export`, `werkzeuge`, `beispiele`. Andere landen unter „Sonstiges“.
 - Die `id` muss mit der `id` in der `plugin.toml` des Plug-ins übereinstimmen und darf sich nie ändern.
 - Hier stehen nur Plug-ins von Dennis Guse.
