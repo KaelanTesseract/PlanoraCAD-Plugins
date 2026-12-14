@@ -10,6 +10,17 @@
       },
       "kategorie": "beispiele",
       "repo": "https://github.com/KaelanTesseract/PlanoraCAD-Plugin-Hallo"
+    },
+    {
+      "id": "planora.gridfinity",
+      "name": { "de": "Gridfinity", "en": "Gridfinity" },
+      "beschreibung": {
+        "de": "Gridfinity-Behälter und -Grundplatten als bearbeitbare Körper: Raster, Höhe, Lippe, Magnete, Schrauben, Fächer, Leiste und Griffmulde einstellbar.",
+        "en": "Gridfinity bins and baseplates as editable bodies: grid, height, lip, magnets, screws, dividers, label tab and scoop are adjustable."
+      },
+      "kategorie": "werkzeuge",
+      "repo": "https://github.com/KaelanTesseract/PlanoraCAD-Plugin-Gridfinity",
+      "symbol": "gridfinity.png"
     }
   ]
 }

@@ -22,3 +22,4 @@ Regeln:
 | Plug-in | Repo |
 |---|---|
 | Beispiel-Hallo | [PlanoraCAD-Plugin-Hallo](https://github.com/KaelanTesseract/PlanoraCAD-Plugin-Hallo) |
+| Gridfinity | [PlanoraCAD-Plugin-Gridfinity](https://github.com/KaelanTesseract/PlanoraCAD-Plugin-Gridfinity) |
